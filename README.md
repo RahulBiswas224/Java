@@ -1,4 +1,4 @@
-markdown_content = """# ☕ Java Code Collection
+☕ Java Code Collection
 
 Welcome to my personal Java repository! This space serves as an archive of my Java programming journey, containing various scripts, projects, and academic assignments. 
 
